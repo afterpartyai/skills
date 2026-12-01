@@ -1,5 +1,7 @@
 # Matteo Collina's Skills
 
+[![Listed on SS33](https://ss33.ai/api/v1/ss33/badge/mcollina.svg)](https://ss33.ai/skills/by/mcollina)
+
 Skills for AI-assisted development.
 
 ## Available Skills
